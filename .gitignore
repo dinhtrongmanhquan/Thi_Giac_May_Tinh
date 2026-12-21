@@ -1,0 +1,13 @@
+# Python & Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local OS / Editor / Temp
+.DS_Store
+Thumbs.db
+*.tmp
+screenshots/
+crash_log.txt
