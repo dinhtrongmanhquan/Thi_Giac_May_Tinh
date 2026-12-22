@@ -108,7 +108,7 @@ Yêu cầu **Python 3.10 hoặc 3.11** (khuyến nghị trên Windows có Webcam
 
 1. Clone repository về máy:
    ```bash
-   git clone https://github.com/LeTheDuy-hihi/THI_GIAC_MAY_TINH.git
+   git clone (https://github.com/dinhtrongmanhquan/Thi_Giac_May_Tinh.git)
    cd THI_GIAC_MAY_TINH
    ```
 
@@ -127,5 +127,5 @@ Yêu cầu **Python 3.10 hoặc 3.11** (khuyến nghị trên Windows có Webcam
 
 ## 7. Tác giả
 
-- **Lê Thế Duy**
-- GitHub: [LeTheDuy-hihi](https://github.com/LeTheDuy-hihi)
+- **Đinh Trọng Mạnh Quân **
+- GitHub:[dinhtrongmanhquan](https://github.com/dinhtrongmanhquan/Thi_Giac_May_Tinh.git)
