@@ -4,7 +4,7 @@
 
 - **Tác giả:** Đinh Trọng Mạnh Quân
 - **Ngôn ngữ & Thư viện:** Python 3.11, OpenCV, MediaPipe Tasks (`HandLandmarker`), Pygame, NumPy
-- **Repository:** https://github.com/LeTheDuy-hihi/THI_GIAC_MAY_TINH
+- **Repository:** [https://github.com/dinhtrongmanhquan/Thi_Giac_May_Tinh.git](https://github.com/dinhtrongmanhquan/Thi_Giac_May_Tinh.git)
 
 ---
 
