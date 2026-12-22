@@ -2,7 +2,7 @@
 
 Đồ án môn **Thị giác Máy tính (Computer Vision)** — game hành động đi cảnh 2D phong cách Hi-Bit Pixel Art điều khiển bằng cử chỉ 2 bàn tay qua Webcam theo thời gian thực.
 
-- **Tác giả:** Lê Thế Duy
+- **Tác giả:** Đinh Trọng Mạnh Quân
 - **Ngôn ngữ & Thư viện:** Python 3.11, OpenCV, MediaPipe Tasks (`HandLandmarker`), Pygame, NumPy
 - **Repository:** https://github.com/LeTheDuy-hihi/THI_GIAC_MAY_TINH
 
